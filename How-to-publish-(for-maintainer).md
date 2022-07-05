@@ -13,7 +13,7 @@
 ### Prepare next patch version
 
 1. Lookup PR whose title "Bump up patch version" (Bellow referred to as NextPathVersion)
-    * ex. https://github.com/weseek/awesome-database-backup/pull/92
+    * ex. https://github.com/weseek/awesome-database-backup/pull/97
 2. Merge NextPathVersion
 3. Check the PR has been created whose title is "Release ${next patch version}"
 
