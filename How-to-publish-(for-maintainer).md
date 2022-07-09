@@ -1,6 +1,6 @@
-## bump up patch version
+## Bump up PATCH version
 
-### Release next patch version
+### Release next PATCH version
 
 1. Merge PR whose title "Release v${next patch version}"
     * ex. https://github.com/weseek/awesome-database-backup/pull/17
@@ -10,16 +10,16 @@
         * Target: stable
     1. Publish release
 
-### Prepare next patch version
+### Prepare next PATCH version
 
 1. Lookup PR whose title "Bump up patch version" (Bellow referred to as NextPathVersion)
     * ex. https://github.com/weseek/awesome-database-backup/pull/97
 2. Merge NextPathVersion
 3. Check the PR has been created whose title is "Release ${next patch version}"
 
-## bump up minor/major version
+## Bump up MINOR/MAJOR version
 
-### Release next minor/major version
+### Release next MINOR/MAJOR version
 
 1. Change PR whose title "Release v${next patch version}" to "Release v${next minor/major version}" (Bellow referred to as ReleasePR)
 2. Bump up version all of "pacakge.json" in this monorepo
@@ -33,7 +33,7 @@
         * Target: stable
     1. Publish release
 
-### Prepare next patch version
+### Prepare next PATCH version
 
 1. Lookup PR whose title "Bump up patch version" (Bellow referred to as NextPathVersion)
     * ex. https://github.com/weseek/awesome-database-backup/pull/97
