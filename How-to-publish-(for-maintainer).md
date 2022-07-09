@@ -13,7 +13,7 @@
 ### Prepare next PATCH version
 
 1. Lookup PR whose title "Bump up patch version" (Bellow referred to as NextPathVersion)
-    * ex. https://github.com/weseek/awesome-database-backup/pull/97
+    * Lookup PR from https://github.com/weseek/awesome-database-backup/pulls?q=is%3Apr+is%3Aopen+%22Bump+up+patch+version%22
 2. Merge NextPathVersion
 3. Check the PR has been created whose title is "Release ${next patch version}"
 
@@ -33,6 +33,6 @@
 ### Prepare next PATCH version
 
 1. Lookup PR whose title "Bump up patch version" (Bellow referred to as NextPathVersion)
-    * ex. https://github.com/weseek/awesome-database-backup/pull/97
+    * Lookup PR from https://github.com/weseek/awesome-database-backup/pulls?q=is%3Apr+is%3Aopen+%22Bump+up+patch+version%22
 2. Merge NextPathVersion
 3. Check the PR has been created whose title is "Release ${next patch version}"
