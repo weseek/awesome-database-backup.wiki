@@ -7,7 +7,7 @@
 2. Publish Release prepared as draft
     1. Lookup Release from https://github.com/weseek/awesome-database-backup/releases
     1. Edit Release and set follows
-        * Target: stable
+        * Target: `stable`
     1. Publish Release
 
 ### Prepare next PATCH version
@@ -27,7 +27,7 @@
 4. Publish Release prepared as draft
     1. Lookup Release from https://github.com/weseek/awesome-database-backup/releases
     1. Edit Release and set follows
-        * Target: stable
+        * Target: `stable`
     1. Publish Release
 
 ### Prepare next PATCH version
