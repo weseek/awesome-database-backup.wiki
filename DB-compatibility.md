@@ -10,6 +10,8 @@ For DB client and server compatibility, please refer to the respective official 
     - https://www.mongodb.com/resources/products/compatibilities/compatibility
     - https://www.mongodb.com/docs/drivers/about-compatibility/
     - https://www.mongodb.com/legal/support-policy/lifecycles
+    - MongoDB tool and server compatibility
+        - https://www.mongodb.com/docs/database-tools/release-notes/database-tools-changelog/
 - PostgreSQL
     - https://www.postgresql.org/support/versioning/ (ref. https://www.postgresql.org/message-id/f16255ccf97b1fec2b4d33eaf967973b0ed97abd.camel%40cybertec.at)
 
