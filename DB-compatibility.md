@@ -1,3 +1,18 @@
+# About this page
+
+You can see the version of the tool contained in the container of awesome-database-backup.
+
+For DB client and server compatibility, please refer to the respective official sites.
+
+- MariaDB
+    - https://mariadb.com/kb/en/mariadb-vs-mysql-compatibility/
+- MongoDB
+    - https://www.mongodb.com/resources/products/compatibilities/compatibility
+    - https://www.mongodb.com/docs/drivers/about-compatibility/
+    - https://www.mongodb.com/legal/support-policy/lifecycles
+- PostgreSQL
+    - https://www.postgresql.org/support/versioning/ (ref. https://www.postgresql.org/message-id/f16255ccf97b1fec2b4d33eaf967973b0ed97abd.camel%40cybertec.at)
+
 # awesome-mariadb-backup
 
 ## v0.2.5
