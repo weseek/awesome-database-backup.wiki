@@ -1,4 +1,4 @@
 ## for maintainer
 
 - [[Release flow]]
-- [[How to publish (for maintainer)]]
+- [[公開方法 (メンテナー向け)]]
