@@ -1,5 +1,6 @@
 # Node.js, yarn バージョニングポリシー
 - Node.js は LTS の最新版を使う
+- `@types/node` は Node.js とメジャーバージョンを揃える
 - yarn は Dockerfile 内に含まれているバージョンを使う
 
 # Node.js, yarn アップデート方法
