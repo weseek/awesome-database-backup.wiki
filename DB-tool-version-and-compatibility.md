@@ -1,4 +1,4 @@
-## DB tool version and Docker tag
+# DB tool version and Docker tag
 
 You can see the version of the tools included in the awesome-database-backup container by [Releases](https://github.com/weseek/awesome-database-backup/releases).
 
@@ -16,7 +16,7 @@ For example, when awesome-mongodb-backup (AMB) version 1.2.3 is released, some i
 |awesome-mongodb-backup:1.2.3-mongodb-100.10.0| version 1.2.3 of AMB and version 100.10.0 of MongoDB Tools|
 
 
-### Use case of Docker tag
+## Use case of Docker tag
 
 The image tag for awesome-database-backup (ADB) will be available to specify the latest within the major version and the latest within the minor version.
 There will also be a specified version of DB tools that can be used to specify the latest, the latest within the major version, and the latest within the minor version.
