@@ -12,10 +12,13 @@
             - 開発環境の Node.js を更新した後の Node.js バージョンに合わせる
 - Node.js のバージョン制約を更新する
     - apps/**/package.json の engines にある node, yarn のバージョン制約を更新する
-    - 開発環境の Node.js を更新した後の yarn バージョンに合わせる
+    - 開発環境の Node.js を更新した後の node.js, yarn バージョンに合わせる
         ```json
           "engines": {
             "node": ">= XXX < YYY",
             "yarn": ">= 1.22.4"
           }
         ```
+- `@types/node` をアップデートする
+    1. `package.json` のバージョン制約を更新する
+    2. `yarn install` を実行して `yarn.lock` ファイルを更新する
