@@ -1,3 +1,5 @@
+- [[DB tool version and compatibility]]
+
 ## for maintainer
 
 - [[Release flow]]
