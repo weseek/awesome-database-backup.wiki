@@ -1,0 +1,21 @@
+# Node.js, yarn バージョニングポリシー
+- Node.js は LTS の最新版を使う
+- yarn は Dockerfile 内に含まれているバージョンを使う
+
+# Node.js, yarn アップデート方法
+- 実行環境の Node.js をアップデートする
+    - 開発環境
+        - .devcontainer/Dockerfile
+            - `ARG VARIANT="22"` を更新する
+    - 本番環境
+        - docker/Dockerfile
+            - 開発環境の Node.js を更新した後の Node.js バージョンに合わせる
+- Node.js のバージョン制約を更新する
+    - apps/**/package.json の engines にある node, yarn のバージョン制約を更新する
+    - 開発環境の Node.js を更新した後の yarn バージョンに合わせる
+        ```json
+          "engines": {
+            "node": ">= XXX < YYY",
+            "yarn": ">= 1.22.4"
+          }
+        ```
