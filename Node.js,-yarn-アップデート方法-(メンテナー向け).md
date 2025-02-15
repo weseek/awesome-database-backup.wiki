@@ -25,3 +25,7 @@
 - `@types/node` をアップデートする
     1. `package.json` のバージョン制約を更新する
     2. `yarn install` を実行して `yarn.lock` ファイルを更新する
+
+# 参考
+
+https://github.com/weseek/awesome-database-backup/pull/794
