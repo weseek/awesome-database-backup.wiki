@@ -16,9 +16,11 @@
         ```json
           "engines": {
             "node": ">= XXX < YYY",
-            "yarn": ">= 1.22.4"
+            "yarn": ">= X.Y.Z"
           }
         ```
+        - Node.js のバージョンはメジャーバージョンを指定する (ex. `"node": ">= 22 < 23"`)
+        - yarn のバージョンはフルバージョンを指定する (ex. `">= 1.22.4"`)
 - `@types/node` をアップデートする
     1. `package.json` のバージョン制約を更新する
     2. `yarn install` を実行して `yarn.lock` ファイルを更新する
