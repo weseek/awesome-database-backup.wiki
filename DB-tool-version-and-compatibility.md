@@ -1,52 +1,59 @@
-# DB tool version and Docker tag
+# Database Backup Tool Documentation
 
-You can see the version of the tools included in the awesome-database-backup container by [Releases](https://github.com/weseek/awesome-database-backup/releases).
+## Docker Image Tagging Policy
 
-When awesome-database-backup is released, several Docker images will be released for each of the multiple DB tool versions.
+Our Docker images follow a specific tagging convention to ensure versioning flexibility:
 
-For example, when awesome-mongodb-backup (AMB) version 1.2.3 is released, some images contains the version 100.5.4, 100.6.1, 100.7.5, 100.8.0, 100.9.5, 100.10.0 of MongoDB Tools are released.
+### Basic Image/Tag Format
+```
+awesome-{db-type}-backup:{version}[-{db-type}-{db-version}]
+```
 
-| Docker image | Description |
-| --- | --- |
-|awesome-mongodb-backup:1.2.3-mongodb-100.5.4| version 1.2.3 of AMB and version 100.5.4 of MongoDB Tools |
-|awesome-mongodb-backup:1.2.3-mongodb-100.6.1| version 1.2.3 of AMB and version 100.6.1 of MongoDB Tools |
-|awesome-mongodb-backup:1.2.3-mongodb-100.7.5| version 1.2.3 of AMB and version 100.7.5 of MongoDB Tools |
-|awesome-mongodb-backup:1.2.3-mongodb-100.8.0| version 1.2.3 of AMB and version 100.8.0 of MongoDB Tools |
-|awesome-mongodb-backup:1.2.3-mongodb-100.9.5| version 1.2.3 of AMB and version 100.9.5 of MongoDB Tools |
-|awesome-mongodb-backup:1.2.3-mongodb-100.10.0| version 1.2.3 of AMB and version 100.10.0 of MongoDB Tools|
+### Version Tagging Examples
+When awesome-mongodb-backup (AMB) v1.2.3 is released:
 
+1. awesome-mongodb-backup Version-based Tags
+- `latest` - Latest version
+- `1` - Major version specification
+- `1.2` - Minor version specification
+- `1.2.3` - Patch version specification
 
-## Use case of Docker tag
+2. DB Tool Version Tags
+- `1.2.3-mongodb-100.5.4` - Specific AMB version and DB tool versions
+- `mongodb-100.5.4` - Specific DB tool version (latest AMB version)
+- `mongodb-100.5.4-1` - DB tool version with major AMB version
+- `mongodb-100.5.4-1.2` - DB tool version with minor AMB version
 
-The image tag for awesome-database-backup (ADB) will be available to specify the latest within the major version and the latest within the minor version.
-There will also be a specified version of DB tools that can be used to specify the latest, the latest within the major version, and the latest within the minor version.
-You can set the necessary tags by referring to the description.
+## Tag Usage Scenarios
 
-For example, when awesome-mongodb-backup (AMB) version 1.2.3 is released, the followings tags are released.
+1. **Latest Version Usage**
+   - Tag: `latest`
+   - Use Case: Development environments requiring the newest features
 
-| Image | Description |
-| --- | --- |
-|awesome-mongodb-backup:latest                | latest version of awesome-mongodb-backup and latest version of DB tool|
-| awesome-mongodb-backup:1                     | specified major version of awesome-mongodb-backup and latest version of DB tool|
-|awesome-mongodb-backup:1.2                   | specified minor version of awesome-mongodb-backup and latest version of DB tool|
-|awesome-mongodb-backup:1.2.3                 | specified patch version of awesome-mongodb-backup and latest version of DB tool|
-|awesome-mongodb-backup:1.2.3-mongodb-100.5.4 | specified patch version of awesome-mongodb-backup and latest version of DB tool (except when DB tool version does not exist)|
-|awesome-mongodb-backup:mongodb-100.5.4       | specified version of DB tool version and latest version of awesome-mongodb-backup (except when DB tool version does not exist)|
-|awesome-mongodb-backup:mongodb-100.5.4-1     | specified version of DB tool version and major version of awesome-mongodb-backup (except when DB tool version does not exist)|
-|awesome-mongodb-backup:mongodb-100.5.4-1.2   | specified version of DB tool version and minor version of awesome-mongodb-backup (except when DB tool version does not exist)|
+2. **Stable Version Usage**
+   - Tag: `1` or `1.2`
+   - Use Case: Production environments where stability is priority
 
-# DB tool and server compatibility
+3. **Fixed Version Requirements**
+   - Tag: `1.2.3` or `1.2.3-mongodb-100.5.4`
+   - Use Case: Production environments requiring reproducibility
 
-For DB client and server compatibility, please refer to the respective official sites.
+4. **Specific DB Tool Version Requirements**
+   - Tag: `mongodb-100.5.4` or `mongodb-100.5.4-1.2`
+   - Use Case: Environments requiring strict database compatibility
 
-- MariaDB
-    - https://mariadb.com/kb/en/mariadb-vs-mysql-compatibility/
-- MongoDB
-    - https://www.mongodb.com/resources/products/compatibilities/compatibility
-    - https://www.mongodb.com/docs/drivers/about-compatibility/
-    - https://www.mongodb.com/legal/support-policy/lifecycles
-    - MongoDB tool and server compatibility
-        - https://www.mongodb.com/docs/database-tools/release-notes/database-tools-changelog/
-- PostgreSQL
-    - https://www.postgresql.org/support/versioning/ (ref. https://www.postgresql.org/message-id/f16255ccf97b1fec2b4d33eaf967973b0ed97abd.camel%40cybertec.at)
+## Database Compatibility References
 
+Refer to the following official documentation for database compatibility:
+
+### MariaDB
+- [MariaDB vs MySQL Compatibility](https://mariadb.com/kb/en/mariadb-vs-mysql-compatibility/)
+
+### MongoDB
+- [Product Compatibility Matrix](https://www.mongodb.com/resources/products/compatibilities/compatibility)
+- [Driver Compatibility](https://www.mongodb.com/docs/drivers/about-compatibility/)
+- [Support Lifecycle](https://www.mongodb.com/legal/support-policy/lifecycles)
+- [Database Tools Changelog](https://www.mongodb.com/docs/database-tools/release-notes/database-tools-changelog/)
+
+### PostgreSQL
+- [Version Support Policy](https://www.postgresql.org/support/versioning/) ([Re: compatibility matrix between client and server](https://www.postgresql.org/message-id/f16255ccf97b1fec2b4d33eaf967973b0ed97abd.camel%40cybertec.at))
